@@ -1,19 +1,19 @@
 class C3 < Formula
   desc "Code Creative Center — harness/loop engineering for AI software work"
   homepage "https://github.com/sequencestream/c3"
-  version "0.33.1"
+  version "0.34.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/sequencestream/c3/releases/download/v0.33.1/c3-cli-v0.33.1-macos-arm64.tar.gz"
-      sha256 "8843d1c403e695cd143544fd3a167e41ffdd8af5e434a9733e0c037d9abd40e8"
+      url "https://github.com/sequencestream/c3/releases/download/v0.34.0/c3-cli-v0.34.0-macos-arm64.tar.gz"
+      sha256 "c19d24f9d0dd2b42ce17701eb0505f2dbe85437c6600808bc13bb8bde7bd454f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sequencestream/c3/releases/download/v0.33.1/c3-cli-v0.33.1-linux-x64.tar.gz"
-      sha256 "fe161e33e34307fda8964793e6451f54eefea8c95645911f0cf287c8b5249f1d"
+      url "https://github.com/sequencestream/c3/releases/download/v0.34.0/c3-cli-v0.34.0-linux-x64.tar.gz"
+      sha256 "bee5b048b9597b0230868473753123cdf6f733314cbe4cc2f4de342ec4fc728c"
     end
   end
 
